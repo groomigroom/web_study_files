@@ -1,0 +1,59 @@
+Tailwind CSS는 화면 크기별 중단점(Breakpoint) 접두사를 유틸리티 클래스 앞에 붙여 모바일 퍼스트(Mobile-First) 방식으로 반응형 웹을 스타일링합니다. 접두사가 없는 클래스는 모든 화면(기본·모바일)에 적용되고, 접두사가 붙은 클래스는 해당 너비 이상부터 적용됩니다. [1] (https://soondububu.tistory.com/67), [2] (https://velog.io/@tangerine/Tailwind-CSS%EB%A1%9C-%EB%B0%98%EC%9D%91%ED%98%95-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EB%A7%8C%EB%93%A4%EA%B8%B0), [3] (https://www.devteam.co.kr/article/26/tailwind-css%EB%A1%9C-%EB%B0%98%EC%9D%91%ED%98%95-%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+
+기본 중단점(Breakpoints)
+
+• 접두사 없음: 0px 이상 (모바일 기본)
+• sm:: 640px 이상 (@media (min-width: 640px))
+• md:: 768px 이상 (@media (min-width: 768px))
+• lg:: 1024px 이상 (@media (min-width: 1024px))
+• xl:: 1280px 이상
+• 2xl:: 1536px 이상 [1] (https://soondububu.tistory.com/67)
+
+자주 쓰는 반응형 패턴 예시
+
+1. 방향 전환 (Flexbox)
+모바일에서는 세로로 쌓고, 태블릿(md) 이상부터 가로로 배치합니다. [1] (https://soondububu.tistory.com/67)
+html
+<div class="flex flex-col gap-4 md:flex-row">
+  <div class="flex-1 bg-gray-100 p-4">왼쪽 영역</div>
+  <div class="flex-1 bg-gray-100 p-4">오른쪽 영역</div>
+</div>
+코드를 사용할 때는 주의가 필요합니다.
+2. 컬럼 수 조절 (Grid)
+모바일 1열, 태블릿(md) 2열, 데스크톱(lg) 4열로 구성합니다. [1] (https://ash9river.tistory.com/115)
+html
+<div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
+  <div class="rounded border p-4">카드 1</div>
+  <div class="rounded border p-4">카드 2</div>
+  <div class="rounded border p-4">카드 3</div>
+  <div class="rounded border p-4">카드 4</div>
+</div>
+코드를 사용할 때는 주의가 필요합니다.
+3. 텍스트 크기 및 여백 조정
+html
+<h1 class="text-xl font-bold sm:text-2xl lg:text-4xl">
+  반응형 제목
+</h1>
+<section class="px-4 py-6 md:px-8 lg:px-16">
+  컨테이너 여백
+</section>
+코드를 사용할 때는 주의가 필요합니다.
+4. 요소 숨김·노출
+html
+<!-- 모바일에서만 보임 -->
+<button class="block md:hidden">메뉴 열기</button>
+
+<!-- md 이상에서만 보임 -->
+<nav class="hidden md:flex md:gap-6">
+  <a href="#">홈</a>
+  <a href="#">소개</a>
+</nav>
+코드를 사용할 때는 주의가 필요합니다.
+
+실전 팁
+
+• 모바일 기준 먼저 작성: 큰 화면 스타일만 덮어쓰면 코드가 간결해집니다. [1] (https://soondububu.tistory.com/67), [2] (https://www.devteam.co.kr/article/26/tailwind-css%EB%A1%9C-%EB%B0%98%EC%9D%91%ED%98%95-%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+• 최대 너비와 중앙 정렬: 본문 래퍼에 mx-auto max-w-7xl px-4를 조합하면 큰 화면에서 내용이 과도하게 퍼지는 것을 막을 수 있습니다. [1] (https://soondububu.tistory.com/67), [2] (https://ash9river.tistory.com/115)
+• 임의 값(Arbitrary Value) 활용: 디자인 시안이 중단점이나 픽셀 값과 딱 떨어지지 않으면 min-[900px]:grid-cols-3처럼 대괄호 문법으로 직접 지정할 수 있습니다. [1] (https://velog.io/@tangerine/Tailwind-CSS%EB%A1%9C-%EB%B0%98%EC%9D%91%ED%98%95-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+• 관련 입문 예제는 Tailwind CSS로 반응형 레이아웃 만들기, Tailwind css를 이용해서 Responsive(반응형)페이지를 만들어보자 !!, TailwindCSS 반응형 웹 제작 방법에서도 참고할 수 있습니다. [1] (https://heokknkn.tistory.com/19), [2] (https://hwansang0429.tistory.com/m/19), [3] (https://velog.io/@tangerine/Tailwind-CSS%EB%A1%9C-%EB%B0%98%EC%9D%91%ED%98%95-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+구현하려는 화면 구성 (예: 네비게이션 바, 카드 그리드, 대시보드 레이아웃)이나 사용 중인 버전/프레임워크 (예: Tailwind v3/v4, React, Next.js)를 알려주시면 해당 구조에 맞는 클래스와 코드를 바로 작성해 드릴 수 있습니다.
