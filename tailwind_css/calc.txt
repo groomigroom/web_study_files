@@ -1,0 +1,24 @@
+Tailwind CSS에서는 임의의 값(Arbitrary Value) 문법 [...] 안에 calc(...)를 넣어 크기를 지정합니다. [1] (https://stackoverflow.com/questions/65976223/how-to-use-calc-in-tailwind-css), [2] (https://cruip.com/how-to-use-calc-in-tailwind-css/)
+
+기본 사용법
+
+클래스 이름 뒤에 대괄호로 calc()를 감싸고, 연산자 앞뒤에는 공백을 넣지 않는 것이 핵심입니다. [1] (https://stackoverflow.com/questions/65976223/how-to-use-calc-in-tailwind-css)
+html
+<!-- 너비: 100%에서 4rem을 뺀 값 -->
+<div class="w-[calc(100%-4rem)]"></div>
+
+<!-- 높이: 화면 높이(100vh)에서 64px을 뺀 값 -->
+<div class="h-[calc(100vh-64px)]"></div>
+
+<!-- 최대 너비 / 최소 높이 등 다른 크기 유틸리티도 동일 -->
+<div class="max-w-[calc(100%-2rem)] min-h-[calc(100dvh-5rem)]"></div>
+코드를 사용할 때는 주의가 필요합니다.
+
+주의할 점
+
+• 연산자 앞뒤 공백 금지: w-[calc(100% - 4rem)]처럼 공백을 넣으면 Tailwind 클래스로 인식되지 않을 수 있으므로 w-[calc(100%-4rem)]처럼 붙여 씁니다.
+• CSS 변수 활용: 레이아웃 변수와 함께 쓰기도 편리합니다.html
+<main class="h-[calc(100vh-var(--header-height))]">...</main>
+코드를 사용할 때는 주의가 필요합니다.
+• 구버전/특수 케이스 참고: 일부 환경이나 버전에서는 공백 대신 밑줄(_)을 쓰는 표기(w-[calc(100%_-_1rem)])가 안내되기도 하지만, 기본형인 w-[calc(100%-1rem)] 형태가 직관적이고 널리 쓰입니다. 자세한 예시는 Stack Overflow의 calc 사용법 글이나 티스토리 정리 글에서도 확인할 수 있습니다. [1] (https://cruip.com/how-to-use-calc-in-tailwind-css/), [2] (https://stackoverflow.com/questions/65976223/how-to-use-calc-in-tailwind-css), [3] (https://aotoyae.tistory.com/entry/CSSReact-tailwind-%EC%97%90%EC%84%9C-calc-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+적용하려는 레이아웃 크기(예: 헤더를 제외한 본문 높이, 사이드바를 뺀 너비)와 사용 중인 Tailwind 버전을 알려주시면 exact한 클래스 예시를 만들어 드릴 수 있습니다.
