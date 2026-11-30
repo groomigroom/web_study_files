@@ -63,10 +63,11 @@
   display: none;
 }
 ```
-3. JavaScript (파일명 표시)
+# 3. JavaScript (파일명 표시)
 
-기본 input을 숨기면 선택한 파일 이름도 같이 안 보이게 되므로, 파일이 선택될 때마다 이름을 읽어와 화면에 띄워줍니다. [1] (https://velog.io/@sklove96/inputtypefile-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%95%98%EA%B8%B0), [2] (https://parsley-daily.tistory.com/entry/CSS-inputtypefile-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%98%EA%B8%B0)
-javascript
+* 기본 input을 숨기면 선택한 파일 이름도 같이 안 보이게 되므로, 파일이 선택될 때마다 이름을 읽어와 화면에 띄워줍니다.
+
+```javascript
 const fileInput = document.getElementById('file-upload');
 const fileNameDisplay = document.querySelector('.file-name');
 
@@ -83,8 +84,9 @@ fileInput.addEventListener('change', function(event) {
     fileNameDisplay.style.color = '#555';
   }
 });
-코드를 사용할 때는 주의가 필요합니다.
-💡 팁: JS 없이 버튼만 간단히 꾸미고 싶다면?
+```
+
+# 💡 팁: JS 없이 버튼만 간단히 꾸미고 싶다면?
 파일명 표시 영역을 따로 만들지 않고 기본 파일명 텍스트를 그대로 쓰면서 버튼 디자인만 바꾸고 싶다면 최신 CSS의 ::file-selector-button 가상 요소를 사용할 수도 있습니다.
 css
 input[type="file"]::file-selector-button {
