@@ -3,18 +3,17 @@
 기존 input 태그는 화면에서 숨기고, <label> 태그를 버튼처럼 꾸민 뒤 자바스크립트로 파일명을
 띄우는 방식을 가장 많이 사용합니다.
 ```
+# 1. HTML 구조
 
-바로 복사해서 사용할 수 있는 전체 예제 코드입니다.
+* 파일명을 보여줄 영역(.file-name), 버튼 역할을 할 <label>, 그리고 실제로 파일을 받을 <input>을 묶어줍니다.
 
-1. HTML 구조
-
-파일명을 보여줄 영역(.file-name), 버튼 역할을 할 <label>, 그리고 실제로 파일을 받을 <input>을 묶어줍니다. [1] (https://www.designkits.co.kr/blog/web-css/form/input-file?srsltid=AY6E9616wUNRlD-642fJprCy-FS_3diT2dv2rHTWMO2IneKpEFR2XC5F), [2] (https://velog.io/@sklove96/inputtypefile-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%95%98%EA%B8%B0)
-html
+```html
 <div class="file-box">
   <span class="file-name">선택된 파일 없음</span>
   <label for="file-upload" class="file-btn">파일 찾기</label>
   <input type="file" id="file-upload" class="file-input">
 </div>
+```
 코드를 사용할 때는 주의가 필요합니다.
 의 for속성과의 id` 값을 똑같이 맞춰야 라벨을 클릭했을 때 파일 창이 열립니다. [1] (https://helloinyong.tistory.com/275), [2] (https://sum-til.tistory.com/47)
 
