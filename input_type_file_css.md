@@ -16,10 +16,10 @@
 ```
 * for속성과의 id` 값을 똑같이 맞춰야 라벨을 클릭했을 때 파일 창이 열립니다.
 
-2. CSS 스타일링
+# 2. CSS 스타일링
 
-input을 display: none으로 숨기고, 나머지 요소들을 원하는 디자인으로 꾸밉니다. [1] (https://helloinyong.tistory.com/275), [2] (https://www.youtube.com/watch?v=rTamBisIttg)
-css
+* input을 display: none으로 숨기고, 나머지 요소들을 원하는 디자인으로 꾸밉니다.
+```css
 .file-box {
   display: inline-flex;
   align-items: center;
@@ -62,8 +62,7 @@ css
 .file-input {
   display: none;
 }
-코드를 사용할 때는 주의가 필요합니다.
-
+```
 3. JavaScript (파일명 표시)
 
 기본 input을 숨기면 선택한 파일 이름도 같이 안 보이게 되므로, 파일이 선택될 때마다 이름을 읽어와 화면에 띄워줍니다. [1] (https://velog.io/@sklove96/inputtypefile-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%95%98%EA%B8%B0), [2] (https://parsley-daily.tistory.com/entry/CSS-inputtypefile-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%98%EA%B8%B0)
