@@ -87,8 +87,12 @@ fileInput.addEventListener('change', function(event) {
 ```
 
 # 💡 팁: JS 없이 버튼만 간단히 꾸미고 싶다면?
-파일명 표시 영역을 따로 만들지 않고 기본 파일명 텍스트를 그대로 쓰면서 버튼 디자인만 바꾸고 싶다면 최신 CSS의 ::file-selector-button 가상 요소를 사용할 수도 있습니다.
-css
+```
+파일명 표시 영역을 따로 만들지 않고 기본 파일명 텍스트를 그대로
+쓰면서 버튼 디자인만 바꾸고 싶다면 최신 CSS의
+::file-selector-button 가상 요소를 사용할 수도 있습니다.
+```
+```css
 input[type="file"]::file-selector-button {
   padding: 8px 16px;
   background-color: #4f46e5;
@@ -98,8 +102,4 @@ input[type="file"]::file-selector-button {
   cursor: pointer;
   margin-right: 10px;
 }
-코드를 사용할 때는 주의가 필요합니다.
-혹시 구현하시려는 기능에 맞춰 더 다듬어 드릴까요? 아래 내용을 알려주시면 코드를 수정해 드리겠습니다.
-• 다중 파일 업로드 (multiple 속성 사용 여부)
-• 사용 중인 환경 (순수 HTML/JS, React, Vue 등)
-• 원하는 디자인 형태 (드래그 앤 드롭 박스, 아이콘 버튼 등)
+```
