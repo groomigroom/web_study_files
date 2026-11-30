@@ -103,3 +103,29 @@ input[type="file"]::file-selector-button {
   margin-right: 10px;
 }
 ```
+# html 틀
+```html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    #imgFile::file-selector-button {
+      height: 30px; 
+      border: 5px solid #333;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <input type="file" name="imgFile" id="imgFile">
+</body>
+</html>
+```
