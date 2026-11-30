@@ -1,4 +1,9 @@
-<input type="file"> 태그는 브라우저마다 기본 디자인이 고정되어 있어 직접 CSS를 입히기 어렵습니다. 기존 input 태그는 화면에서 숨기고, <label> 태그를 버튼처럼 꾸민 뒤 자바스크립트로 파일명을 띄우는 방식을 가장 많이 사용합니다. [1] (https://www.designkits.co.kr/blog/web-css/form/input-file?srsltid=AY6E9616wUNRlD-642fJprCy-FS_3diT2dv2rHTWMO2IneKpEFR2XC5F), [2] (https://velog.io/@sklove96/inputtypefile-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%95%98%EA%B8%B0), [3] (https://helloinyong.tistory.com/275)
+```
+<input type="file"> 태그는 브라우저마다 기본 디자인이 고정되어 있어 직접 CSS를 입히기 어렵습니다.
+기존 input 태그는 화면에서 숨기고, <label> 태그를 버튼처럼 꾸민 뒤 자바스크립트로 파일명을
+띄우는 방식을 가장 많이 사용합니다.
+```
+
 바로 복사해서 사용할 수 있는 전체 예제 코드입니다.
 
 1. HTML 구조
