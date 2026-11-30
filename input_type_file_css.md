@@ -14,8 +14,7 @@
   <input type="file" id="file-upload" class="file-input">
 </div>
 ```
-코드를 사용할 때는 주의가 필요합니다.
-의 for속성과의 id` 값을 똑같이 맞춰야 라벨을 클릭했을 때 파일 창이 열립니다. [1] (https://helloinyong.tistory.com/275), [2] (https://sum-til.tistory.com/47)
+* for속성과의 id` 값을 똑같이 맞춰야 라벨을 클릭했을 때 파일 창이 열립니다.
 
 2. CSS 스타일링
 
