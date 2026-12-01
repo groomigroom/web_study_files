@@ -9,16 +9,16 @@
 <div class="relative -z-10">뒤에 배치</div>
 <div class="relative z-auto">자동 순서</div>
 ```
-코드를 사용할 때는 주의가 필요합니다.
 
-2. 임의의 값 (Arbitrary Value)
 
-기본 목록에 없는 숫자를 쓰려면 대괄호 []를 사용합니다. [1] (https://v3.tailwindcss.com/docs/z-index)
-html
+# 임의의 값 (Arbitrary Value)
+
+기본 목록에 없는 숫자를 쓰려면 대괄호 []를 사용합니다.
+```html
 <div class="relative z-[100]">z-index: 100</div>
 <div class="relative z-[9999]">z-index: 9999</div>
-코드를 사용할 때는 주의가 필요합니다.
-CSS 변수를 쓸 때는 z-(<custom-property>) 형태도 지원됩니다 (예: z-(--my-z)). [1] (https://tailwindcss.com/docs/z-index)
+```
+CSS 변수를 쓸 때는 z-(<custom-property>) 형태도 지원됩니다 (예: z-(--my-z)).
 
 3. 반응형 및 상태 접두사
 
