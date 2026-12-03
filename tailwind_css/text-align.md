@@ -1,15 +1,20 @@
-Tailwind CSS에서는 text-left, text-center, text-right, text-justify, text-start, text-end 유틸리티 클래스를 사용해서 텍스트를 정렬해요. 자세한 클래스 목록과 반응형 적용법은 Tailwind CSS text-align 문서에서 확인할 수 있어요. [1] (https://tailwindcss.com/docs/text-align)
+```
+Tailwind CSS에서는 text-left, text-center, text-right, text-justify, text-start, text-end
+유틸리티 클래스를 사용해서 텍스트를 정렬해요.
+자세한 클래스 목록과 반응형 적용법은 Tailwind CSS text-align 문서에서 확인할 수 있어요.
+[1] (https://tailwindcss.com/docs/text-align)
+```
 
-기본 정렬 클래스
+# 기본 정렬 클래스
 
-• text-left: text-align: left; (왼쪽 정렬)
-• text-center: text-align: center; (가운데 정렬)
-• text-right: text-align: right; (오른쪽 정렬)
-• text-justify: text-align: justify; (양쪽 정렬)
-• text-start: text-align: start; (문서 방향 기준 시작점 정렬)
-• text-end: text-align: end; (문서 방향 기준 끝점 정렬) [1] (https://yslifenotes.tistory.com/94), [2] (https://tailwindcss.com/docs/text-align)
+* text-left: text-align: left; (왼쪽 정렬)
+* text-center: text-align: center; (가운데 정렬)
+* text-right: text-align: right; (오른쪽 정렬)
+* text-justify: text-align: justify; (양쪽 정렬)
+* text-start: text-align: start; (문서 방향 기준 시작점 정렬)
+* text-end: text-align: end; (문서 방향 기준 끝점 정렬)
 
-사용 예시
+# 사용 예시
 
 html
 <p class="text-left">왼쪽 정렬 텍스트</p>
