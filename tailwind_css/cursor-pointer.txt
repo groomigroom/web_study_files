@@ -1,0 +1,1 @@
+Tailwind CSS에서 cursor: pointer;는 cursor-pointer 클래스로 표현합니다
