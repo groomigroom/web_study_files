@@ -12,12 +12,13 @@
     const value = document.getElementById("username").value;
     console.log(value);
   });
-</script>```
+</script>
+```
 
-2. querySelector로 가져오기
+# querySelector로 가져오기
 
-CSS 선택자를 그대로 쓸 수 있어 편합니다.
-javascript
+* CSS 선택자를 그대로 쓸 수 있어 편합니다.
+```javascript
 // id가 username인 요소
 const byId = document.querySelector("#username").value;
 
@@ -26,7 +27,7 @@ const byClass = document.querySelector(".user-input").value;
 
 // name 속성이 email인 요소
 const byName = document.querySelector('input[name="email"]').value;
-코드를 사용할 때는 주의가 필요합니다.
+```
 
 3. 여러 개를 한 번에 가져올 때 (querySelectorAll)
 
