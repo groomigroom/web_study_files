@@ -1,8 +1,8 @@
-<form> 태그 없이도 DOM 선택자로 <input> 요소를 찾은 뒤 .value 속성을 읽으면 입력값을 바로 가져올 수 있습니다. [1] (https://ludeno-studying.tistory.com/77), [2] (https://wonisdaily.tistory.com/153)
+* <form> 태그 없이도 DOM 선택자로 <input> 요소를 찾은 뒤 .value 속성을 읽으면 입력값을 바로 가져올 수 있습니다.
 
-1. id로 가져오기 (가장 흔함)
+# id로 가져오기 (가장 흔함)
 
-html
+```html
 <input type="text" id="username">
 <button type="button" id="btn">확인</button>
 
@@ -12,8 +12,7 @@ html
     const value = document.getElementById("username").value;
     console.log(value);
   });
-</script>
-코드를 사용할 때는 주의가 필요합니다.
+</script>```
 
 2. querySelector로 가져오기
 
