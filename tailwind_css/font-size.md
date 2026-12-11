@@ -1,19 +1,20 @@
-Tailwind CSS에서는 text-* 유틸리티 클래스를 사용해 글자 크기를 지정합니다. [1] (https://tailwindcss.com/docs/font-size), [2] (https://www.coddykit.com/ko/courses/learn_tailwind_css/font-size-and-font-weight-10738065)
+Tailwind CSS에서는 text-* 유틸리티 클래스를 사용해 글자 크기를 지정합니다.
 
-1. 기본 클래스 사용 (text-xs ~ text-9xl)
+# 기본 클래스 사용 (text-xs ~ text-9xl)
 
-기본 루트 폰트 크기(16px = 1rem) 기준으로 스케일이 정해져 있습니다. [1] (https://www.youtube.com/watch?v=A07cNqlGJ0Q), [2] (https://tailwindcss.com/docs/font-size)
-• text-xs: 0.75rem (12px)
-• text-sm: 0.875rem (14px)
-• text-base: 1rem (16px)
-• text-lg: 1.125rem (18px)
-• text-xl: 1.25rem (20px)
-• text-2xl: 1.5rem (24px)
-• text-4xl: 2.25rem (36px)
-• text-9xl: 8rem (128px) [1] (https://goodbegunishalfdone.tistory.com/entry/Tailwind-CSS-%ED%83%80%EC%9D%B4%ED%8F%AC%EA%B7%B8%EB%9E%98%ED%94%BC), [2] (https://www.coddykit.com/ko/courses/learn_tailwind_css/font-size-and-font-weight-10738065), [3] (https://tailwindcss.com/docs/font-size), [4] (https://www.youtube.com/watch?v=A07cNqlGJ0Q)
-html
+기본 루트 폰트 크기(16px = 1rem) 기준으로 스케일이 정해져 있습니다.
+* text-xs: 0.75rem (12px)
+* text-sm: 0.875rem (14px)
+* text-base: 1rem (16px)
+* text-lg: 1.125rem (18px)
+* text-xl: 1.25rem (20px)
+* text-2xl: 1.5rem (24px)
+* text-4xl: 2.25rem (36px)
+* text-9xl: 8rem (128px)
+
+```html
 <p class="text-lg">조금 큰 본문 텍스트</p>
-코드를 사용할 때는 주의가 필요합니다.
+```
 
 2. 줄 간격(line-height) 함께 지정
 
