@@ -16,21 +16,21 @@ Tailwind CSS에서는 text-* 유틸리티 클래스를 사용해 글자 크기�
 <p class="text-lg">조금 큰 본문 텍스트</p>
 ```
 
-2. 줄 간격(line-height) 함께 지정
+# 줄 간격(line-height) 함께 지정
 
-슬래시(/) 뒤에 줄 간격 값을 함께 적을 수 있습니다. [1] (https://tailwindcss.com/docs/font-size)
-html
+슬래시(/) 뒤에 줄 간격 값을 함께 적을 수 있습니다.
+```html
 <p class="text-sm/6">글자 크기 14px에 줄 간격 조합</p>
 <p class="text-lg/7">글자 크기 18px에 줄 간격 조합</p>
-코드를 사용할 때는 주의가 필요합니다.
+```
 
-3. 임의의 값(Arbitrary Value) 직접 지정
+# 임의의 값(Arbitrary Value) 직접 지정
 
-정해진 스케일 외의 값이 필요할 때 대괄호([])를 사용합니다. [1] (https://tailwindcss.com/docs/font-size), [2] (https://www.youtube.com/watch?v=_xoyOfIzyJc)
-html
+정해진 스케일 외의 값이 필요할 때 대괄호([])를 사용합니다.
+```html
 <p class="text-[22px]">22px 직접 지정</p>
 <p class="text-[1.35rem]">1.35rem 직접 지정</p>
-코드를 사용할 때는 주의가 필요합니다.
+```
 
 4. 반응형 적용
 
