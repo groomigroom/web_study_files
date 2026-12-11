@@ -41,14 +41,12 @@ sm:, md:, lg: 같은 브레이크포인트 접두사를 붙이면 화면 크기�
 
 # 커스텀 크기 정의
 
-* Tailwind v4 이상: CSS의 @theme 블록에서 --text-* 변수로 정의합니다.css
+* Tailwind v4 이상: CSS의 @theme 블록에서 --text-* 변수로 정의합니다.
 ```css
 @theme {
   --text-tiny: 0.625rem;
   --text-tiny--line-height: 1rem;
 }
 ```
-코드를 사용할 때는 주의가 필요합니다.
-• Tailwind v3 이하: tailwind.config.js의 theme.extend.fontSize에서 설정합니다. [1] (https://tailwindcss.com/docs/font-size), [2] (https://rudaks.tistory.com/entry/Tailwind-CSS-%EB%B2%88%EC%97%AD-Font-Size), [3] (https://goddino.tistory.com/entry/css-tailwind-fontsize-color-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%98%EB%8A%94-%EB%B2%95-1)
-자세한 옵션은 Tailwind CSS 공식 문서에서 확인할 수 있습니다. [1] (https://tailwindcss.com/docs/font-size)
-사용 중인 Tailwind 버전(v3 또는 v4)이나 원하는 글자 크기 단위(px, rem 등)를 알려주시면, 프로젝트 설정에 맞춘 커스텀 예시를 만들어 드릴게요.
+
+* Tailwind v3 이하: tailwind.config.js의 theme.extend.fontSize에서 설정합니다.
